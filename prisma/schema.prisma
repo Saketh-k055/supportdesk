@@ -1,0 +1,180 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// User roles
+enum Role {
+  ADMIN
+  USER
+}
+
+// Ticket status
+enum TicketStatus {
+  OPEN
+  IN_PROGRESS
+  RESOLVED
+  CANCELLED
+}
+
+enum TicketHistoryAction {
+  STATUS_CHANGED
+  ASSIGNED
+  UNASSIGNED
+}
+
+// Ticket priority
+enum TicketPriority {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum NotificationType {
+  TICKET_ASSIGNED
+  TICKET_STATUS_CHANGED
+  NEW_COMMENT
+}
+
+// Existing User model + new relationships
+model User {
+  id             String         @id @default(cuid())
+  name           String
+  email          String         @unique
+  passwordHash   String
+  role           Role           @default(USER)
+  isActive       Boolean        @default(true)
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+  notifications  Notification[]
+
+  // Tickets created by this user
+  createdTickets Ticket[] @relation("TicketCreator")
+
+  // Tickets assigned to this user
+  assignedTickets Ticket[] @relation("TicketAssignee")
+
+  // Comments written by this user
+  comments Comment[]
+
+  // Ticket status history performed by this user
+  ticketHistory TicketHistory[] @relation("TicketHistoryActor")
+}
+
+// Support tickets
+model Ticket {
+  id            String         @id @default(cuid())
+  title         String         @db.VarChar(150)
+  description   String         @db.Text
+  status        TicketStatus   @default(OPEN)
+  priority      TicketPriority @default(MEDIUM)
+  notifications Notification[]
+
+  // Ticket creator
+  createdById String
+  createdBy   User   @relation("TicketCreator", fields: [createdById], references: [id], onDelete: Restrict)
+
+  // Assigned administrator
+  assignedToId String?
+  assignedTo   User?   @relation("TicketAssignee", fields: [assignedToId], references: [id], onDelete: SetNull)
+
+  // Ticket category
+  categoryId String
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+
+  // Related records
+  comments Comment[]
+  history  TicketHistory[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([createdById, createdAt])
+  @@index([assignedToId, status])
+  @@index([categoryId])
+  @@index([status, createdAt])
+}
+
+// Ticket categories
+model Category {
+  id          String  @id @default(cuid())
+  name        String  @unique
+  description String?
+  isActive    Boolean @default(true)
+
+  tickets Ticket[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// Comments on tickets
+model Comment {
+  id      String @id @default(cuid())
+  message String @db.Text
+
+  ticketId String
+  ticket   Ticket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  createdAt DateTime @default(now())
+
+  @@index([ticketId, createdAt])
+  @@index([userId])
+}
+
+// Ticket status history
+model TicketHistory {
+  id String @id @default(cuid())
+
+  ticketId String
+  ticket   Ticket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+
+  changedById String
+  changedBy   User   @relation("TicketHistoryActor", fields: [changedById], references: [id], onDelete: Restrict)
+
+  // History action
+  action TicketHistoryAction @default(STATUS_CHANGED)
+
+  // Status changes
+  oldStatus TicketStatus?
+  newStatus TicketStatus?
+
+  // Assignment changes
+  oldAssignedToId String?
+  newAssignedToId String?
+
+  createdAt DateTime @default(now())
+
+  @@index([ticketId, createdAt])
+  @@index([changedById])
+}
+
+model Notification {
+  id String @id @default(cuid())
+
+  userId   String
+  ticketId String?
+
+  type NotificationType
+
+  title   String
+  message String
+
+  isRead Boolean @default(false)
+
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  ticket Ticket? @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+
+  @@index([userId, isRead, createdAt])
+  @@index([ticketId])
+}
