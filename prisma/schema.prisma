@@ -40,7 +40,7 @@ enum NotificationType {
   NEW_COMMENT
 }
 
-// Existing User model + new relationships
+// User model +  relationships
 model User {
   id             String         @id @default(cuid())
   name           String
