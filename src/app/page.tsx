@@ -98,13 +98,13 @@ export default function HomePage() {
         <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-sm">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#5138F5] text-white shadow-sm">
               <Ticket size={23} />
             </div>
 
             <div>
               <h1 className="text-xl font-bold tracking-tight text-slate-900">
-                Support<span className="text-indigo-600">Desk</span>
+                Support<span className="text-[#5138F5]">Desk</span>
               </h1>
               <p className="text-[10px] font-medium tracking-widest text-slate-400">
                 SUPPORT MANAGEMENT
@@ -116,21 +116,21 @@ export default function HomePage() {
           <nav className="hidden items-center gap-8 md:flex">
             <a
               href="#features"
-              className="text-sm font-medium text-slate-600 transition hover:text-indigo-600"
+              className="text-sm font-medium text-slate-600 transition hover:text-[#5138F5]"
             >
               Features
             </a>
 
             <a
               href="#workflow"
-              className="text-sm font-medium text-slate-600 transition hover:text-indigo-600"
+              className="text-sm font-medium text-slate-600 transition hover:text-[#5138F5]"
             >
               How It Works
             </a>
 
             <a
               href="#about"
-              className="text-sm font-medium text-slate-600 transition hover:text-indigo-600"
+              className="text-sm font-medium text-slate-600 transition hover:text-[#5138F5]"
             >
               About
             </a>
@@ -147,7 +147,7 @@ export default function HomePage() {
 
             <Link
               href="/register"
-              className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#5138F5] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#4328D9]"
             >
               Get Started
               <ArrowUpRight size={16} />
@@ -157,29 +157,29 @@ export default function HomePage() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative isolate">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#080F27] via-[#111A3B] to-[#1E1B4B]">
         {/* Background decorations */}
-        <div className="pointer-events-none absolute -right-32 -top-20 -z-10 h-112.5 w-112.5 rounded-full bg-indigo-100/60 blur-3xl" />
-        <div className="pointer-events-none absolute -left-32 top-52 -z-10 h-72 w-72 rounded-full bg-blue-100/50 blur-3xl" />
+        <div className="pointer-events-none absolute -right-32 -top-20 -z-10 h-112.5 w-112.5 rounded-full bg-[#5138F5]/20 blur-3xl" />
+        <div className="pointer-events-none absolute -left-32 top-52 -z-10 h-72 w-72 rounded-full bg-[#6478FF]/15 blur-3xl" />
 
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 sm:px-8 md:py-9 lg:grid-cols-2 lg:px-10">
           {/* Hero Content */}
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-white px-6 py-3 shadow-sm">
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-6 py-3 shadow-sm backdrop-blur">
               <span className="h-2 w-2 rounded-full bg-green-500" />
-              <span className="text-xs font-semibold text-indigo-700">
+              <span className="text-xs font-semibold text-white">
                 One place for all your support requests
               </span>
             </div>
 
-            <h1 className="mt-7 max-w-2xl text-4xl font-extrabold leading-[1.13] tracking-tight text-slate-900 sm:text-5xl lg:text-[58px]">
+            <h1 className="mt-7 max-w-2xl text-4xl font-extrabold leading-[1.13] tracking-tight text-white sm:text-5xl lg:text-[58px]">
               Support your team.
-              <span className="mt-2 block text-indigo-600">
+              <span className="mt-2 block text-[#8B7CFF]">
                 Resolve issues faster.
               </span>
             </h1>
 
-            <p className="mt-7 max-w-xl text-base leading-8 text-slate-600 sm:text-lg">
+            <p className="mt-7 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
               Simplify support management with a centralized platform to create
               tickets, collaborate with your team, track progress and resolve
               issues efficiently.
@@ -188,7 +188,7 @@ export default function HomePage() {
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link
                 href="/register"
-                className="inline-flex items-center gap-3 rounded-xl bg-indigo-600 px-6 py-4 text-sm font-bold text-white shadow-lg shadow-indigo-200 transition hover:-translate-y-0.5 hover:bg-indigo-700"
+                className="inline-flex items-center gap-3 rounded-xl bg-[#5138F5] px-6 py-4 text-sm font-bold text-white shadow-lg shadow-[#DCD6FF] transition hover:-translate-y-0.5 hover:bg-[#4328D9]"
               >
                 Get Started
                 <ArrowRight size={18} />
@@ -196,13 +196,13 @@ export default function HomePage() {
 
               <Link
                 href="/login"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-4 text-sm font-bold text-slate-700 transition hover:border-indigo-200 hover:bg-indigo-50"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/5 px-6 py-4 text-sm font-bold text-white transition hover:border-white/50 hover:bg-white/10"
               >
                 Sign In
               </Link>
             </div>
 
-            <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs font-medium text-slate-500">
+            <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs font-medium text-slate-300">
               <span className="flex items-center gap-2">
                 <CheckCircle2 size={16} className="text-green-600" />
                 Secure authentication
@@ -222,13 +222,13 @@ export default function HomePage() {
 
           {/* Dashboard Preview */}
           <div className="relative mx-auto w-full max-w-xl">
-            <div className="absolute -inset-4 rounded-[32px] bg-indigo-100/70 blur-2xl" />
+            <div className="absolute -inset-4 rounded-[32px] bg-[#5138F5]/20 blur-2xl" />
 
-            <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-5 shadow-2xl shadow-slate-300/50 sm:p-7">
+            <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-5 shadow-2xl shadow-black/30 sm:p-7">
               {/* Preview Header */}
               <div className="flex items-center justify-between border-b border-slate-100 pb-5">
                 <div>
-                  <p className="text-xs font-semibold text-indigo-600">
+                  <p className="text-xs font-semibold text-[#5138F5]">
                     SUPPORTDESK OVERVIEW
                   </p>
                   <h2 className="mt-1 text-xl font-bold text-slate-900">
@@ -236,15 +236,15 @@ export default function HomePage() {
                   </h2>
                 </div>
 
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F1EFFF] text-[#5138F5]">
                   <BarChart3 size={21} />
                 </div>
               </div>
 
               {/* Statistics */}
               <div className="mt-6 grid grid-cols-2 gap-3">
-                <div className="rounded-2xl bg-indigo-50 p-4">
-                  <Ticket size={20} className="text-indigo-600" />
+                <div className="rounded-2xl bg-[#F1EFFF] p-4">
+                  <Ticket size={20} className="text-[#5138F5]" />
                   <p className="mt-4 text-2xl font-bold text-slate-900">128</p>
                   <p className="mt-1 text-xs text-slate-500">Total Tickets</p>
                 </div>
@@ -316,7 +316,7 @@ export default function HomePage() {
 
               {/* Floating Notification */}
               {/* <div className="absolute -bottom-5 -left-3 flex max-w-[240px] items-center gap-3 rounded-2xl border border-slate-100 bg-white p-4 shadow-xl sm:-left-10">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F1EFFF] text-[#5138F5]">
                   <Bell size={19} />
                 </div>
 
@@ -329,7 +329,7 @@ export default function HomePage() {
                   </p>
                 </div>
 
-                <span className="h-2 w-2 shrink-0 rounded-full bg-indigo-600" />
+                <span className="h-2 w-2 shrink-0 rounded-full bg-[#5138F5]" />
               </div> */}
             </div>
           </div>
@@ -343,7 +343,7 @@ export default function HomePage() {
       >
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-sm font-bold uppercase tracking-widest text-indigo-600">
+            <p className="text-sm font-bold uppercase tracking-widest text-[#5138F5]">
               Platform Features
             </p>
 
@@ -364,9 +364,9 @@ export default function HomePage() {
               return (
                 <div
                   key={feature.title}
-                  className="group rounded-2xl border border-slate-200 bg-slate-50/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:bg-white hover:shadow-xl hover:shadow-indigo-100/60"
+                  className="group rounded-2xl border border-slate-200 bg-slate-50/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#C9C0FF] hover:bg-white hover:shadow-xl hover:shadow-[#DCD6FF]/60"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600 transition group-hover:bg-indigo-600 group-hover:text-white">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#F1EFFF] text-[#5138F5] transition group-hover:bg-[#5138F5] group-hover:text-white">
                     <Icon size={23} />
                   </div>
 
@@ -388,7 +388,7 @@ export default function HomePage() {
       <section id="workflow" className="bg-slate-50 py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-sm font-bold uppercase tracking-widest text-indigo-600">
+            <p className="text-sm font-bold uppercase tracking-widest text-[#5138F5]">
               Simple Workflow
             </p>
 
@@ -412,7 +412,7 @@ export default function HomePage() {
                   className="relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
                 >
                   <div className="flex items-center justify-between">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F1EFFF] text-[#5138F5]">
                       <Icon size={22} />
                     </div>
 
@@ -439,7 +439,7 @@ export default function HomePage() {
       <section id="about" className="border-y border-slate-200 bg-white py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:px-10">
           <div>
-            <p className="text-sm font-bold uppercase tracking-widest text-indigo-600">
+            <p className="text-sm font-bold uppercase tracking-widest text-[#5138F5]">
               Built for Better Support
             </p>
 
@@ -456,7 +456,7 @@ export default function HomePage() {
 
             <Link
               href="/register"
-              className="mt-8 inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-indigo-700"
+              className="mt-8 inline-flex items-center gap-2 rounded-xl bg-[#5138F5] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#4328D9]"
             >
               Create Your Account
               <ArrowRight size={17} />
@@ -465,23 +465,23 @@ export default function HomePage() {
 
           <div className="grid grid-cols-2 gap-4">
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-              <ShieldCheck size={27} className="text-indigo-600" />
+              <ShieldCheck size={27} className="text-[#5138F5]" />
               <h3 className="mt-5 font-bold text-slate-900">Secure Access</h3>
               <p className="mt-2 text-sm leading-6 text-slate-500">
                 Authentication and role-based permissions.
               </p>
             </div>
 
-            <div className="mt-8 rounded-2xl border border-slate-200 bg-indigo-50 p-6">
-              <Users size={27} className="text-indigo-600" />
+            <div className="mt-8 rounded-2xl border border-slate-200 bg-[#F1EFFF] p-6">
+              <Users size={27} className="text-[#5138F5]" />
               <h3 className="mt-5 font-bold text-slate-900">Team Workflow</h3>
               <p className="mt-2 text-sm leading-6 text-slate-500">
                 Clear assignments and organized collaboration.
               </p>
             </div>
 
-            <div className="rounded-2xl border border-slate-200 bg-indigo-50 p-6">
-              <BarChart3 size={27} className="text-indigo-600" />
+            <div className="rounded-2xl border border-slate-200 bg-[#F1EFFF] p-6">
+              <BarChart3 size={27} className="text-[#5138F5]" />
               <h3 className="mt-5 font-bold text-slate-900">Clear Insights</h3>
               <p className="mt-2 text-sm leading-6 text-slate-500">
                 Track ticket activity through dashboard analytics.
@@ -489,7 +489,7 @@ export default function HomePage() {
             </div>
 
             <div className="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-6">
-              <MessageSquare size={27} className="text-indigo-600" />
+              <MessageSquare size={27} className="text-[#5138F5]" />
               <h3 className="mt-5 font-bold text-slate-900">
                 Better Communication
               </h3>
@@ -503,12 +503,12 @@ export default function HomePage() {
 
       {/* CTA Section */}
       <section className="bg-slate-50 px-5 py-20 sm:px-8">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-indigo-600 px-7 py-14 text-center shadow-xl shadow-indigo-200 sm:px-14 sm:py-16">
+        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-gradient-to-r from-[#080F27] via-[#17204A] to-[#5138F5] px-7 py-14 text-center shadow-xl shadow-[#DCD6FF] sm:px-14 sm:py-16">
           <div className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full border-[45px] border-white/10" />
           <div className="pointer-events-none absolute -bottom-40 -left-20 h-80 w-80 rounded-full border-[45px] border-white/10" />
 
           <div className="relative">
-            <p className="text-sm font-semibold tracking-widest text-indigo-200">
+            <p className="text-sm font-semibold tracking-widest text-[#C8C0FF]">
               GET STARTED WITH SUPPORTDESK
             </p>
 
@@ -516,7 +516,7 @@ export default function HomePage() {
               Make support requests simpler to manage.
             </h2>
 
-            <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-indigo-100 sm:text-base">
+            <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-violet-100 sm:text-base">
               Bring your support activities together and make every ticket
               easier to track, manage and resolve.
             </p>
@@ -524,7 +524,7 @@ export default function HomePage() {
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Link
                 href="/register"
-                className="inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-indigo-700 transition hover:bg-indigo-50"
+                className="inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-[#5138F5] transition hover:bg-[#F1EFFF]"
               >
                 Get Started
                 <ArrowRight size={17} />
@@ -545,7 +545,7 @@ export default function HomePage() {
       <footer className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-5 py-8 sm:px-8 md:flex-row md:items-center lg:px-10">
           <Link href="/" className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#5138F5] text-white">
               <Ticket size={21} />
             </div>
 
@@ -558,19 +558,19 @@ export default function HomePage() {
           </Link>
 
           <div className="flex flex-wrap gap-6 text-sm text-slate-500">
-            <a href="#features" className="hover:text-indigo-600">
+            <a href="#features" className="hover:text-[#5138F5]">
               Features
             </a>
 
-            <a href="#workflow" className="hover:text-indigo-600">
+            <a href="#workflow" className="hover:text-[#5138F5]">
               How It Works
             </a>
 
-            <Link href="/login" className="hover:text-indigo-600">
+            <Link href="/login" className="hover:text-[#5138F5]">
               Login
             </Link>
 
-            <Link href="/register" className="hover:text-indigo-600">
+            <Link href="/register" className="hover:text-[#5138F5]">
               Register
             </Link>
           </div>
