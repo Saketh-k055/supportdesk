@@ -159,13 +159,13 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative isolate">
         {/* Background decorations */}
-        <div className="pointer-events-none absolute -right-32 -top-20 -z-10 h-[450px] w-[450px] rounded-full bg-indigo-100/60 blur-3xl" />
+        <div className="pointer-events-none absolute -right-32 -top-20 -z-10 h-112.5 w-112.5 rounded-full bg-indigo-100/60 blur-3xl" />
         <div className="pointer-events-none absolute -left-32 top-52 -z-10 h-72 w-72 rounded-full bg-blue-100/50 blur-3xl" />
 
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 sm:px-8 md:py-28 lg:grid-cols-2 lg:px-10">
+        <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 sm:px-8 md:py-9 lg:grid-cols-2 lg:px-10">
           {/* Hero Content */}
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-white px-4 py-2 shadow-sm">
+            <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-white px-6 py-3 shadow-sm">
               <span className="h-2 w-2 rounded-full bg-green-500" />
               <span className="text-xs font-semibold text-indigo-700">
                 One place for all your support requests
@@ -315,7 +315,7 @@ export default function HomePage() {
               </div>
 
               {/* Floating Notification */}
-              <div className="absolute -bottom-5 -left-3 flex max-w-[240px] items-center gap-3 rounded-2xl border border-slate-100 bg-white p-4 shadow-xl sm:-left-10">
+              {/* <div className="absolute -bottom-5 -left-3 flex max-w-[240px] items-center gap-3 rounded-2xl border border-slate-100 bg-white p-4 shadow-xl sm:-left-10">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
                   <Bell size={19} />
                 </div>
@@ -330,7 +330,7 @@ export default function HomePage() {
                 </div>
 
                 <span className="h-2 w-2 shrink-0 rounded-full bg-indigo-600" />
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
@@ -416,7 +416,7 @@ export default function HomePage() {
                       <Icon size={22} />
                     </div>
 
-                    <span className="text-3xl font-extrabold text-slate-100">
+                    <span className="text-3xl font-extrabold text-slate-300">
                       {step.number}
                     </span>
                   </div>

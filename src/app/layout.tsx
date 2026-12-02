@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "SupportDesk",
-  description: "A simple support desk application built with Next.js, TypeScript, and Tailwind CSS.",
+  description:
+    "A simple support desk application built with Next.js, TypeScript, and Tailwind CSS.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
